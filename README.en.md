@@ -1,4 +1,4 @@
-# [C#] Debounce vs Throttle on .NET 8: a timeline lab for search boxes
+# [C#] Debounce vs Throttle on .NET 11: a timeline lab for search boxes
 
 ![Debounce vs Throttle](assets/cover.png)
 
@@ -26,7 +26,7 @@ One input timeline, three strategies side by side. Time is driven by a fake cloc
 | Strategy C | Throttle 300ms, leading only (trailing off) |
 | Pass condition | Does the final value "csharp sqlite wal" ever get emitted? |
 
-Environment: .NET SDK 8.0.428, Ubuntu 24.04 x64. The core has zero external packages, only the built-in `TimeProvider`.
+Environment: .NET SDK 11.0.101, Ubuntu 24.04 x64. The core has zero external packages, only the built-in `TimeProvider`.
 
 ## Code
 
