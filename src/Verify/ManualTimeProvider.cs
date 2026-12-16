@@ -1,8 +1,8 @@
-namespace DebounceThrottle.Tests;
+namespace Verify;
 
 /// <summary>
 /// 手刻假時鐘：不用真的等 300ms，Advance 多少就跳多少。
-/// 這樣測試跑得快，而且不會因為 CI 機器忙就 flaky。
+/// 這樣驗證跑得快，而且不會因為機器忙就 flaky。
 /// </summary>
 public sealed class ManualTimeProvider : TimeProvider
 {

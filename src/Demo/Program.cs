@@ -46,7 +46,7 @@ void Run(string title, Func<ManualClock, IDisposable> make)
 static void Print(ManualClock clock, string value) =>
     Console.WriteLine($"  t={clock.NowMs,5}ms  EMIT \"{value}\"");
 
-/// <summary>Demo 專用假時鐘，跟測試專案裡的是同一套想法。</summary>
+/// <summary>Demo 專用假時鐘，跟 Verify 專案裡的是同一套想法。</summary>
 sealed class ManualClock : TimeProvider
 {
     private readonly List<ManualTimer> _timers = new();
